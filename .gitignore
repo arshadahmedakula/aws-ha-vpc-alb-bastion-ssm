@@ -1,0 +1,16 @@
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+credentials
+*.credentials
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
+
+# Keep only reviewed, redacted project evidence
+assets/screenshots/raw/

@@ -14,4 +14,4 @@ Use only redacted images in this repository. Suggested filenames:
 | `08-ssm-session.png` | Successful Session Manager session |
 | `09-application-validation.png` | Browser responses from both private targets |
 
-Before adding an image, blur or crop account IDs, IP addresses, DNS names, usernames, local paths, device names, session IDs, and all credentials. Never publish terminal output containing EC2 instance-profile credentials, even if they are expired.
+

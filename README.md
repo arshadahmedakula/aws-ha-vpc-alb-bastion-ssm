@@ -115,3 +115,5 @@ NGINX was configured manually during validation. Since application instances bel
 ## Cleanup
 
 The lab resources were deleted after testing. When reproducing this environment, delete the NAT Gateway, load balancer, Auto Scaling Group, EC2 instances, Elastic IP allocations, and other billable resources when finished.
+
+Author: Arshad Ahmed Akula

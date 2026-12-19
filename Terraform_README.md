@@ -285,4 +285,4 @@ terraform destroy
 
 **Arshad Ahmed Akula**  
 Cloud / DevOps Engineer  
-[LinkedIn Profile](YOUR_LINKEDIN_URL) | [GitHub Profile](https://github.com/arshadahmedakula) | [Email](mailto:arshadknl2002@gmail.com)
+[GitHub: @arshadahmedakula](https://github.com/arshadahmedakula) | [Email: arshadknl2002@gmail.com](mailto:arshadknl2002@gmail.com)

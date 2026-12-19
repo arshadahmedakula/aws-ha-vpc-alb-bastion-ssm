@@ -283,6 +283,6 @@ terraform destroy
 
 ## Author
 
-**[Your Name]**  
+**Arshad Ahmed Akula**  
 Cloud / DevOps Engineer  
-[LinkedIn Profile] | [GitHub Profile] | [Email]
+[LinkedIn Profile] | [GitHub: @arshadahmedakula] | [Email-arshadknl2002@gmail.com]
